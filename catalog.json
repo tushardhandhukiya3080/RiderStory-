@@ -1,0 +1,250 @@
+[
+  {
+    "name": "Hyundai Creta",
+    "image": "/auto21.webp",
+    "seats": 5,
+    "type": "SUV",
+    "fuel": "Petrol",
+    "transmission": "Manual"
+  },
+  {
+    "name": "Mahindra Thar Roxx Automatic",
+    "image": "/auto14.webp",
+    "seats": 5,
+    "type": "SUV",
+    "fuel": "Enquire",
+    "transmission": "Automatic"
+  },
+  {
+    "name": "Maruti Suzuki Ertiga CNG",
+    "image": "/auto12.webp",
+    "seats": 7,
+    "type": "MPV",
+    "fuel": "Petrol / CNG",
+    "transmission": "Manual"
+  },
+  {
+    "name": "Hyundai i20",
+    "image": "/auto3.webp",
+    "seats": 5,
+    "type": "Hatchback",
+    "fuel": "Petrol",
+    "transmission": "Enquire"
+  },
+  {
+    "name": "BMW X1",
+    "image": "/auto1.webp",
+    "seats": 5,
+    "type": "SUV",
+    "fuel": "Enquire",
+    "transmission": "Automatic"
+  },
+  {
+    "name": "Maruti Suzuki Jimny",
+    "image": "/auto13.webp",
+    "seats": 4,
+    "type": "SUV",
+    "fuel": "Petrol",
+    "transmission": "Automatic"
+  },
+  {
+    "name": "Hyundai Aura CNG",
+    "image": "/auto2.webp",
+    "seats": 5,
+    "type": "Sedan",
+    "fuel": "Petrol / CNG",
+    "transmission": "Enquire"
+  },
+  {
+    "name": "Maruti Suzuki Wagon R",
+    "image": "/auto4.webp",
+    "seats": 5,
+    "type": "Hatchback",
+    "fuel": "Petrol / CNG",
+    "transmission": "Manual"
+  },
+  {
+    "name": "Hyundai Venue",
+    "image": "/auto5.webp",
+    "seats": 5,
+    "type": "SUV",
+    "fuel": "Enquire",
+    "transmission": "Enquire"
+  },
+  {
+    "name": "Tata Tiago CNG",
+    "image": "/auto7.webp",
+    "seats": 5,
+    "type": "Hatchback",
+    "fuel": "Petrol / CNG",
+    "transmission": "Manual"
+  },
+  {
+    "name": "Hyundai Verna Automatic",
+    "image": "/auto8.webp",
+    "seats": 5,
+    "type": "Sedan",
+    "fuel": "Petrol",
+    "transmission": "Automatic"
+  },
+  {
+    "name": "Maruti Suzuki Swift",
+    "image": "/auto10.webp",
+    "seats": 5,
+    "type": "Hatchback",
+    "fuel": "Petrol",
+    "transmission": "Enquire"
+  },
+  {
+    "name": "Maruti Suzuki Baleno",
+    "image": "/auto11.webp",
+    "seats": 5,
+    "type": "Hatchback",
+    "fuel": "Petrol",
+    "transmission": "Enquire"
+  },
+  {
+    "name": "Mahindra XUV300",
+    "image": "/auto15.webp",
+    "seats": 5,
+    "type": "SUV",
+    "fuel": "Enquire",
+    "transmission": "Enquire"
+  },
+  {
+    "name": "Kia Carens",
+    "image": "/auto16.webp",
+    "seats": 7,
+    "type": "MPV",
+    "fuel": "Enquire",
+    "transmission": "Enquire"
+  },
+  {
+    "name": "Mahindra XUV700",
+    "image": "/auto17.webp",
+    "seats": 7,
+    "type": "SUV",
+    "fuel": "Enquire",
+    "transmission": "Enquire"
+  },
+  {
+    "name": "Maruti Suzuki Brezza CNG",
+    "image": "/auto18.webp",
+    "seats": 5,
+    "type": "SUV",
+    "fuel": "Petrol / CNG",
+    "transmission": "Enquire"
+  },
+  {
+    "name": "Maruti Suzuki Fronx",
+    "image": "/auto19.webp",
+    "seats": 5,
+    "type": "SUV",
+    "fuel": "Petrol",
+    "transmission": "Enquire"
+  },
+  {
+    "name": "Toyota Taisor Automatic",
+    "image": "/auto20.webp",
+    "seats": 5,
+    "type": "SUV",
+    "fuel": "Petrol",
+    "transmission": "Automatic"
+  },
+  {
+    "name": "Hyundai Creta Automatic",
+    "image": "/auto23.webp",
+    "seats": 5,
+    "type": "SUV",
+    "fuel": "Petrol",
+    "transmission": "Automatic"
+  },
+  {
+    "name": "Maruti Suzuki Ertiga Hybrid",
+    "image": "/auto26.webp",
+    "seats": 7,
+    "type": "MPV",
+    "fuel": "Hybrid",
+    "transmission": "Manual"
+  },
+  {
+    "name": "Tata Harrier",
+    "image": "/auto27.webp",
+    "seats": 5,
+    "type": "SUV",
+    "fuel": "Diesel",
+    "transmission": "Enquire"
+  },
+  {
+    "name": "Hyundai i20 Automatic",
+    "image": "/auto28.webp",
+    "seats": 5,
+    "type": "Hatchback",
+    "fuel": "Petrol",
+    "transmission": "Automatic"
+  },
+  {
+    "name": "Toyota Innova Crysta",
+    "image": "/auto31.webp",
+    "seats": 7,
+    "type": "MPV",
+    "fuel": "Diesel",
+    "transmission": "Enquire"
+  },
+  {
+    "name": "Tata Nexon",
+    "image": "/auto32.webp",
+    "seats": 5,
+    "type": "SUV",
+    "fuel": "Enquire",
+    "transmission": "Enquire"
+  },
+  {
+    "name": "Toyota Innova Hycross",
+    "image": "/auto33.webp",
+    "seats": 7,
+    "type": "MPV",
+    "fuel": "Hybrid",
+    "transmission": "Enquire"
+  },
+  {
+    "name": "Kia Seltos Automatic",
+    "image": "/auto34.webp",
+    "seats": 5,
+    "type": "SUV",
+    "fuel": "Enquire",
+    "transmission": "Automatic"
+  },
+  {
+    "name": "Kia Seltos",
+    "image": "/auto35.webp",
+    "seats": 5,
+    "type": "SUV",
+    "fuel": "Enquire",
+    "transmission": "Enquire"
+  },
+  {
+    "name": "Skoda Fabia",
+    "image": "/auto36.webp",
+    "seats": 5,
+    "type": "Hatchback",
+    "fuel": "Petrol / CNG",
+    "transmission": "Manual"
+  },
+  {
+    "name": "Kia Sonet Semi-Automatic",
+    "image": "/auto37.webp",
+    "seats": 5,
+    "type": "SUV",
+    "fuel": "Enquire",
+    "transmission": "Semi-Automatic"
+  },
+  {
+    "name": "Maruti Suzuki Swift Automatic",
+    "image": "/auto38.webp",
+    "seats": 5,
+    "type": "Hatchback",
+    "fuel": "Petrol",
+    "transmission": "Automatic"
+  }
+]

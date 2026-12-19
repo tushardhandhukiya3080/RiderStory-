@@ -1,0 +1,5 @@
+# Run from the release directory in an approved environment with pinned Node and Chrome.
+# Set environment and working directory in the job runner. Keep logs private.
+15 2 * * * npm run seo:sync
+30 3 * * 1 npm run seo:lab
+15 4 * * * npm run seo:monitor
